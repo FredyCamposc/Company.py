@@ -1,0 +1,13 @@
+
+# 1️⃣ Función para ingresar los datos del empleado
+
+def ingresar_datos():
+    print("\n Ingreso de datos del empleado")
+    nombre = str(input("Ingrese el nombre del empleado: "))
+    edad = int(input("Ingrese la edad del empleado: "))
+    cargo = str(input("Ingrese el cargo del empleado: "))
+    sueldo = int(input("Ingrese el sueldo base: "))
+    porcentaje = float(input("Ingrese el porcentaje de bono (%): "))
+
+    print("✅ Datos registrados correctamente.\n")
+    return nombre, edad, cargo, sueldo, porcentaje 
